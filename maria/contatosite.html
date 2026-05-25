@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato - Currículo</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+}
+
+/* Menu */
+nav {
+    background-color: #c12b99;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #9c2ba7;
+}
+
+/* Container */
+.container {
+    max-width: 700px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    margin-bottom: 15px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* Botão */
+button {
+    padding: 12px;
+    background-color: #d479cb;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ff009d;
+}
+
+/* Informações extras */
+.info {
+    margin-top: 20px;
+    text-align: center;
+    color: #780741;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="home2.html">Home</a>
+    <a href="quemsou.html">Quem sou?</a>
+    <a href="contato.html">Contato</a>
+</nav>
+
+<div class="container">
+    <h1><img src="/imagens/contato.png" ></h1>
+
+    <form>
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu email" required>
+        <textarea placeholder="Digite sua mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <div class="info">
+        <p>Email: marialuizadiasfontenele@gmail.com</p>
+        <p>Telefone: (31)99530-8043 </p>
+    </div>
+</div>
+
+</body>
+</html>
